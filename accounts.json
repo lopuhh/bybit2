@@ -1,0 +1,16 @@
+{
+  "k1cvc1iu": {
+    "profile_id": "k1cvc1iu",
+    "profile_name": "test",
+    "login": "your@email.com",
+    "password": "yourpassword",
+    "referral_code": "REFCODE123",
+    "script": "script_1",
+    "interval_minutes": 60,
+    "enabled": true,
+    "status": "idle",
+    "last_run": null,
+    "total_runs": 0,
+    "total_errors": 0
+  }
+}
